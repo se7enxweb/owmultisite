@@ -62,3 +62,5 @@ UserRootNode
 ```
 		
  - in `owmultisite.ini` to exclude a siteaccess (i.e to avoid links to admin siteaccess)
+
+**Official status:** Officially Approved for Exponential 6.

@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>OW Multi Site</name>
-        <version>1.4</version>
+        <version>1.4.0</version>
+        <status>approved</status>
         <copyright>Copyright (C) 1999 - 2024 7x and 2012 OPEN WIDE</copyright>
         <license>GNU General Public License v3.0</license>
         <info_url>https://github.com/se7enxweb/owmultisite</info_url>

@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/owmultisite",
     "description": "eZ Publish extension which provides template operators to use to build flexible multi website content handling. Time Tested. Great for all ecommerce websites. Great for smart developers!",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "ezpublish-compatible", "content", "extension", "template", "operators" ],
     "homepage": "https://github.com/se7enxweb/owmultisite",
     "license": "GPL-2.0-or-later",
@@ -24,6 +24,7 @@
         "se7enxweb/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "owmultisite"
     }
 }
